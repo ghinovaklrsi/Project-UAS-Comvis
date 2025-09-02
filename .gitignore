@@ -1,0 +1,10 @@
+# Ignore semua folder data kecuali primer
+/data/*
+!/data/primer/
+
+# Ignore environment
+.venv/
+
+# Ignore file lain yang tidak perlu
+__pycache__/
+*.pyc
